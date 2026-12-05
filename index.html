@@ -150,6 +150,7 @@
   .b3 { background: #003594; color: #ffb81c; }
   .b4 { background: #000000; color: #00ff00; }
   .b5 { background: #c0c0c0; color: #000000; }
+  .b6 { background: #a00000; color: #ffffff; }
   footer {
     border-top: 1px solid var(--border);
     padding: 0.6em 1.25em;
@@ -208,14 +209,15 @@
   <h4>Currently</h4>
   <!-- EDIT: keep this short and current -->
   <p>Working attractions at Walt Disney World. Just finished VACS; now designing an
-  animatronic head and building an RC car.</p>
+  animatronic head.</p>
 
   <h4>Built with</h4>
   <div class="badges">
+    <span class="badge b6">C</span>
     <span class="badge b1">C++</span>
     <span class="badge b2">Python</span>
     <span class="badge b4">ARM asm</span>
-    <span class="badge b3">Pitt ECE</span>
+    <span class="badge b3">VHDL</span>
     <span class="badge b5">STM32</span>
   </div>
 </aside>
@@ -236,9 +238,15 @@
   </p>
   <p>Skills:</p>
   <table class="skills">
-    <tr><td>Hardware</td><td>STM32, FPGA, stepper motors, keypads, 7-segment displays, UART</td></tr>
-    <tr><td>Languages</td><td>C++, C, ARM assembly, VHDL, Python, Lua</td></tr>
-    <tr><td>Tools</td><td>Git, GitHub, GitHub Actions, CMake, VS Code, STM32CubeIDE, Catch2, Quartus, ModelSim</td></tr>
+    <tr><td>Hardware</td><td>STM32, Arduino, Raspberry Pi, FPGA, circuit design, breadboard prototyping,
+      soldering, stepper and brushed DC motors, UART</td></tr>
+    <tr><td>Fabrication</td><td>3D printing, CAD, laser cutting, power and hand tools</td></tr>
+    <tr><td>Languages</td><td>C++, C, Python, JavaScript, Java, HTML/CSS, ARM assembly, VHDL, Lua</td></tr>
+    <tr><td>Software</td><td>Full-stack web and mobile development, JSON, databases,
+      object-oriented design and design patterns</td></tr>
+    <tr><td>Tools</td><td>Git, GitHub, GitHub Actions, CMake, Catch2, VS Code, STM32CubeIDE, Quartus, ModelSim</td></tr>
+    <tr><td>AI</td><td>Claude, ChatGPT, Gemini, AI data annotation</td></tr>
+    <tr><td>Design</td><td>Photoshop, After Effects, user research, usability testing, playtesting</td></tr>
     <tr><td>Libraries</td><td>Tkinter, pygame, Google Colab</td></tr>
   </table>
 </section>
@@ -298,13 +306,14 @@
   <!-- TODO: add demo video link when ready -->
 
   <h3>Animatronic head</h3>
-  <p class="meta">STM32G431, custom PCB, C. In progress.</p>
+  <p class="meta">STM32G431, custom PCB, C, Beckhoff PLC. In progress.</p>
   <p>
     An animatronic with eye pan/tilt, eyelids, and a jaw that moves with audio. I'm
     designing the custom STM32-based PCB and the firmware now, prototyping on an
     STM32G431RB Nucleo, and will assemble the hardware when I'm back in Pittsburgh.
     The motion uses minimum-jerk profiles so movements ease in and out smoothly
-    instead of snapping, which is a big part of what makes a figure look alive.
+    instead of snapping, which is a big part of what makes a figure look alive. Next, I'm
+    integrating a Beckhoff PLC (TwinCAT) into the figure's control system.
   </p>
 
   <h3>RC car</h3>
@@ -359,10 +368,15 @@
   <p class="meta">Disney College Program, Aug 2026 to present</p>
   <p>Operate and load guests on Slinky Dog Dash at Disney's Hollywood Studios.</p>
 
+  <h3>Data Annotator</h3>
+  <!-- EDIT: add the company name and start month -->
+  <p class="meta">Remote, 2026 to present</p>
+  <p>Annotate and evaluate data used to train and improve AI models.</p>
+
   <h3>STEM Instructor, Lavner Education</h3>
   <p class="meta">Summer 2026</p>
   <p>
-    Taught Python and basic neural network concepts to beginners. Rewrote parts of the
+    Taught Python and built neural networks with beginner students. Rewrote parts of the
     curriculum when it proved too advanced for the group, including a scaffolded MNIST
     classifier notebook for class use.
   </p>
@@ -424,7 +438,7 @@
 
 <footer>
   <span class="counter">You are visitor number <span class="hits" id="hits">000000000</span></span>
-  <span>Last updated November 19, 2026. Site built with help from Claude (AI);
+  <span>Last updated November 26, 2026. Site built with help from Claude (AI);
     projects and engineering work are my own.</span>
   <span><a href="#">Back to top</a></span>
 </footer>
